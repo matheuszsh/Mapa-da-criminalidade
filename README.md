@@ -1,2 +1,2 @@
 # Mapa-da-criminalidade
-Análise do primeiro semetre de 2025, utilizando pandas
+Esse projeto faz uma análise real dos casos de occorências de delitos praticados na cidade de São Paulo
